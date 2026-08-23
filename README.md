@@ -1,7 +1,7 @@
 # Marginalia — Document Summary AI Assistant
 
 A MERN-stack app that takes a PDF or scanned image, extracts its text, and
-generates a summary, key points, and structural improvement suggestions.
+generates a summary, key points.
 
 ```
 document-summary-ai/
