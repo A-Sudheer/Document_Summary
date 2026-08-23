@@ -56,16 +56,14 @@ sentences (rather than an LLM's paraphrase) keeps that contract honest.
 ```bash
 cd backend
 npm install
-cp .env.example .env      # fill in MONGO_URI; HF_API_KEY optional
-npm run dev                # nodemon, http://localhost:5000
+npm run dev
 ```
 
 ### Frontend
 ```bash
 cd frontend
 npm install
-cp .env.example .env       # VITE_API_URL, only needed for prod builds
-npm run dev                 # http://localhost:5173
+npm run dev
 ```
 
 ## API
